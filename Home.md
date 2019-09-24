@@ -1,6 +1,5 @@
 Welcome to the BackPropogate wiki!
 
-Features: (Please include a full, comprehensive list of the features of the product)
 
  bool startTrainFromFile(FString path, bool isRelativePath, int countInputParams,int countOutputParams,TArray<int> hiddenLayer, int countIter = 100000) -- start train data from file suitable:
   a b c d e
